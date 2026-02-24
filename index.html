@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="单词伙伴 Vocab Buddy - 面向中国学生的英语词汇学习 App，间隔重复记忆，家长关注进度，学前到高中词库全覆盖。">
+  <title>单词伙伴 Vocab Buddy - 英语词汇学习 App</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">单词伙伴</a>
+      <nav class="nav">
+        <a href="#features">功能特点</a>
+        <a href="#screenshots">应用截图</a>
+        <a href="#download">下载</a>
+      </nav>
+      <button class="nav-toggle" aria-label="打开菜单" type="button"></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">用科学方法，轻松记单词</h1>
+          <p class="hero-subtitle">选年级、下词库，无需注册即可学。间隔重复强化记忆，家长关注进度、点赞鼓励。学前到高中，词库全覆盖。</p>
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-primary">立即下载</a>
+            <a href="#features" class="btn btn-secondary">了解功能</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="phone-mockup">
+            <img src="screenshot/1.png" alt="单词伙伴 App 主界面" class="phone-screen">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <h2 class="section-title">为什么选择单词伙伴</h2>
+        <p class="section-desc">专为中国学生设计，学生端与家长端联动，让背单词更高效、更有陪伴感。</p>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>分年级词库</h3>
+            <p>学前班、幼儿园、小学到高中，按年级选择词库，即下即学，无需注册。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <h3>间隔重复记忆</h3>
+            <p>不认识的词自动加入复习计划，科学安排出现频率，强化长期记忆。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">👨‍👩‍👧</div>
+            <h3>家长关注与鼓励</h3>
+            <p>孩子获取关注码，家长可随时查看学习进度，并点赞鼓励，陪伴学习。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>进度一目了然</h3>
+            <p>每个年级独立进度条，掌握情况清晰可见，支持离线学习与自动同步。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section screenshots">
+      <div class="container">
+        <h2 class="section-title">应用截图</h2>
+        <p class="section-desc">学生端学单词、选年级，家长端看进度、发鼓励。</p>
+        <div class="screenshots-grid">
+          <div class="screenshot-item"><img src="screenshot/1.png" alt="选年级与词库" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+          <div class="screenshot-item"><img src="screenshot/2.png" alt="学单词界面" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+          <div class="screenshot-item"><img src="screenshot/3.png" alt="学习进度" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+          <div class="screenshot-item"><img src="screenshot/4.png" alt="家长端进度" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+          <div class="screenshot-item"><img src="screenshot/5.png" alt="家长点赞鼓励" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section download">
+      <div class="container">
+        <h2 class="section-title">立即开始使用</h2>
+        <p class="section-desc">下载 App，选择年级、下载词库，即可开始学习。</p>
+        <div class="download-options">
+          <a href="#" class="download-btn download-ios" rel="noopener">App Store 下载</a>
+          <a href="#" class="download-btn download-android" rel="noopener">Android 下载</a>
+        </div>
+        <p class="download-note">Android 用户可从本页面或提供的链接下载 APK 安装；iOS 用户请前往 App Store 搜索「单词伙伴」。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-brand">单词伙伴 Vocab Buddy</p>
+      <p class="footer-copy">面向中国学生的英语词汇学习 App · 间隔重复 · 家长关注</p>
+      <p class="footer-legal">© 2025 单词伙伴</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function() {
+      document.querySelector('.nav').classList.toggle('is-open');
+    });
+  </script>
+</body>
+</html>
